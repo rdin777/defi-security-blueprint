@@ -71,3 +71,14 @@ If you appreciate the work and want to support further security research:
 **Wallet Address (ETH/EVM):** 0xBDDD7973D0DE27B715A4A5cbdb87d0DF78757b3A 
 
 
+
+---
+
+## 🔬 DeFi Security Lab — video + article series
+
+Runnable PoCs, each paired with a 4-minute video and a full write-up.
+
+| # | Topic | Lab | Video | Article |
+|---|-------|-----|-------|---------|
+| 1 | Reentrancy | [reentrancy-lab](reentrancy-lab/) | [YouTube](https://youtu.be/XoatKImHejI) | [DEV TO](https://dev.to/rdin777/i-drained-a-smart-contract-in-one-transaction-and-slither-saw-it-coming-mostly-4dlf) |
+| 2 | Oracle manipulation | coming soon | — | — |
