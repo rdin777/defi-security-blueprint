@@ -81,4 +81,4 @@ Runnable PoCs, each paired with a 4-minute video and a full write-up.
 | # | Topic | Lab | Video | Article |
 |---|-------|-----|-------|---------|
 | 1 | Reentrancy | [reentrancy-lab](reentrancy-lab/) | [YouTube](https://youtu.be/XoatKImHejI) | [DEV TO](https://dev.to/rdin777/i-drained-a-smart-contract-in-one-transaction-and-slither-saw-it-coming-mostly-4dlf) |
-| 2 | Oracle manipulation | coming soon | — | — |
+| 2 | Oracle manipulation | [oracle-lab](oracle-lab/) | [YouTube](https://youtu.be/LWCdl8o0R_M) | [DEV TO](https://dev.to/rdin777/i-turned-0-into-18428-in-one-transaction-and-slither-saw-nothing-nad) |
