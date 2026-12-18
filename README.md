@@ -87,3 +87,4 @@ Runnable PoCs, each paired with a 4-minute video and a full write-up.
 | 5 | Permit phishing | [permit-lab](permit-lab/) | [YouTube](https://youtu.be/yAHPBWsWOfI) | [DEV TO](https://dev.to/rdin777/i-drained-a-wallet-with-one-signature-and-slithers-8-findings-were-all-noise-34p) |
 | 6 | Bridge hacks | [bridge-lab](bridge-lab/) | [YouTube](https://youtu.be/RtOpR-k5lo0) | [DEV TO](https://dev.to/rdin777/11-billion-across-three-bridges-three-different-failures-and-the-cheapest-one-was-a-zero-2ek) |
 | 7 | MEV / sandwich | [mev-lab](mev-lab/) | [YouTube](https://youtu.be/uOb8_RPIjfY) | [DEV TO](https://dev.to/rdin777/i-sandwiched-a-swap-in-one-block-and-slithers-13-findings-missed-it-2e91) |
+| 8 | ERC4626 inflation | [vault-lab](vault-lab/) | [YouTube](https://youtu.be/li7QV395A_o) | [DEV TO](https://dev.to/rdin777/i-stole-a-depositors-entire-deposit-with-1-wei-and-slithers-5-findings-missed-it-11nc) |
