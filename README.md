@@ -91,3 +91,4 @@ Runnable PoCs, each paired with a 4-minute video and a full write-up.
 | 9 | Read-only reentrancy | [readonly-lab](readonly-lab/) | [YouTube](https://youtu.be/bLFQXe9Utak) | [DEV TO](https://dev.to/rdin777/i-drained-a-lender-with-one-callback-and-slither-flagged-the-wrong-contract-5ajd) |
 | 10 | L2 sequencer / stale oracle | [sequencer-lab](sequencer-lab/) | [YouTube](https://youtu.be/GTG7TzyVqss) | [DEV TO](https://dev.to/rdin777/the-oracle-wasnt-manipulated-it-was-asleep-l2-sequencer-risk-and-the-tenth-blind-spot-13al) |
 | 11 | Signature replay / EIP-712 | [replay-lab](replay-lab/) | [YouTube](https://youtu.be/yK44yb70q4E) | [DEV TO](https://dev.to/rdin777/one-signature-drained-twice-eip-712-replay-and-the-eleventh-blind-spot-4a49) |
+| 12 | Decimals / precision | [decimals-lab](decimals-lab/) | [YouTube](https://youtu.be/K1hxAEabf0A) | [DEV TO](https://dev.to/rdin777/500k-lost-to-a-decimal-point-decimals-mismatch-and-the-twelfth-blind-spot-46n9) |
